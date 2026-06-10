@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/posts/route": "app/api/posts/route.js",
+  "/api/gallery/route": "app/api/gallery/route.js",
+  "/api/profile/route": "app/api/profile/route.js",
+  "/gallery/page": "app/gallery/page.js",
+  "/api/tags/route": "app/api/tags/route.js",
+  "/page": "app/page.js",
+  "/api/upload/route": "app/api/upload/route.js",
+  "/tags/page": "app/tags/page.js",
+  "/posts/[slug]/page": "app/posts/[slug]/page.js",
+  "/admin/tags/page": "app/admin/tags/page.js",
+  "/admin/profile/page": "app/admin/profile/page.js",
+  "/admin/gallery/page": "app/admin/gallery/page.js",
+  "/admin/posts/page": "app/admin/posts/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/write/page": "app/admin/write/page.js"
+}
